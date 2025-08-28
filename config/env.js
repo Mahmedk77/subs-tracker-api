@@ -1,0 +1,6 @@
+import {config} from 'dotenv';
+//config is used to load env variables
+//path means like unlock from this path
+config({path:`.env.${process.env.NODE_ENV || 'development'}.local`})
+
+export const {SERVER_URL,PORT,NODE_ENV, DB_URI,JWT_SECRET,JWT_EXPIRES_IN,ARCJET_KEY,ARCJET_ENV,QSTASH_URL,QSTASH_TOKEN}=process.env
